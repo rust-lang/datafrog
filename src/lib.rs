@@ -10,6 +10,7 @@
 //! vectors again.
 
 #![forbid(missing_docs)]
+#![cfg_attr(doctest, doc = include_str!("../README.md"))]
 
 mod iteration;
 mod join;
